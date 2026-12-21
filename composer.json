@@ -1,0 +1,18 @@
+{
+    "name": "nathan.pezzotti/seed-events",
+    "require-dev": {
+        "php-stubs/wordpress-stubs": "^7.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "NathanPezzotti\\SeedEvents\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "npezzotti",
+            "email": "nathan.pezzotti@hashicorp.com"
+        }
+    ],
+    "require": {}
+}
